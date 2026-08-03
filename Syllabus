@@ -1,0 +1,32 @@
+*****************************************************************************************************
+Unit -1 [10 Hours]
+*****************************************************************************************************
+Data Structures and Functions: Strings, Indexing and Slicing, String Operators, Escape Sequences,
+String Formatting. List, Tuples. Dictionary, dictionary methods, sorting dictionary, inverting
+dictionary.
+*****************************************************************************************************
+Unit - 2 [10 Hours]
+*****************************************************************************************************
+List and Dictionary Comprehensions: List comprehension, List comprehension using for, nested for
+loops, if, if-else. Dictionary comprehension, Useful Functions: Lambda operator for defining anonymous
+functions, Map, filter, and reduce functions. Enumerate and zip functions.
+*****************************************************************************************************
+Unit - 3 [10 Hours]
+*****************************************************************************************************
+Basics programming for Numerical methods: Creating n-dimensional array, Array indexing and slicing,
+Integer Indexing, Boolean Indexing, Broadcasting, Arithmetic and Statistical operations, any
+conditionals, Merging and splitting, Important built-in methods (example using Python: np.zero, np.ones,
+np.where, np.unique etc).
+*******************************************************************************************************
+Unit - 4 [ 12 Hours]
+*******************************************************************************************************
+Data Manipulation Analysis: Creating series, Data manipulation with series, Creating Data frames,
+Data manipulation with data frames, Data Cleaning, Data Analyzing, Data Visualization, and
+Exploratory Data Analysis.
+Object Oriented Programming concepts – Classes, Abstract Data Types, Inheritance, Encapsulation.
+*******************************************************************************************************
+Total Contact Time: 42 Hours
+1. Richard L. Halterman, Learning to Program with Python.
+2. Miller Curtis, Hands-On Data Analysis with NumPy and pandas, Packt Publishing Limited, ISBN:
+9781789530797.
+3. Jake Vanderplas, Python Data Science
